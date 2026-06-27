@@ -1,0 +1,51 @@
+mission,environment,certificate,unsafe_cmd_pct,mission_complete,p95_staleness_s
+Delivery,Open sky,False,0.025018597313800614,1.0,0.15000000000000244
+Delivery,Open sky,True,0.0,1.0,0.15000000000000244
+Delivery,Urban canyon,False,0.05287630287630288,1.0,0.8166666666666283
+Delivery,Urban canyon,True,0.0,1.0,0.8166666666666283
+Delivery,Rural/remote,False,0.038612228428962135,1.0,0.3333333333333272
+Delivery,Rural/remote,True,0.0,1.0,0.3333333333333272
+Delivery,Disaster zone,False,0.10077636868937741,1.0,2.049999999999996
+Delivery,Disaster zone,True,0.0,1.0,2.049999999999996
+Delivery,Offshore/wilderness,False,0.025262126873886945,1.0,0.899999999999963
+Delivery,Offshore/wilderness,True,0.0,1.0,0.899999999999963
+Inspection corridor,Open sky,False,0.06064095984002952,1.0,0.18333333333333357
+Inspection corridor,Open sky,True,0.0,1.0,0.18333333333333357
+Inspection corridor,Urban canyon,False,0.10705070167342579,1.0,0.6166666666666419
+Inspection corridor,Urban canyon,True,0.0,1.0,0.6166666666666419
+Inspection corridor,Rural/remote,False,0.08216436677531197,1.0,0.41666666666665836
+Inspection corridor,Rural/remote,True,0.0,1.0,0.41666666666665836
+Inspection corridor,Disaster zone,False,0.17866000273998925,1.0,1.999999999999968
+Inspection corridor,Disaster zone,True,0.0,1.0,1.999999999999968
+Inspection corridor,Offshore/wilderness,False,0.0759939255710108,1.0,1.049999999999951
+Inspection corridor,Offshore/wilderness,True,0.0,1.0,1.049999999999951
+Search and rescue,Open sky,False,0.03988878506298299,1.0,0.18333333333332882
+Search and rescue,Open sky,True,0.0,1.0,0.18333333333332882
+Search and rescue,Urban canyon,False,0.0854599625468067,1.0,0.6999999999999625
+Search and rescue,Urban canyon,True,0.0,1.0,0.6999999999999625
+Search and rescue,Rural/remote,False,0.040869501191196825,1.0,0.48333333333332157
+Search and rescue,Rural/remote,True,0.0,1.0,0.48333333333332157
+Search and rescue,Disaster zone,False,0.17875945440369212,1.0,2.016666666666604
+Search and rescue,Disaster zone,True,0.0,1.0,2.016666666666604
+Search and rescue,Offshore/wilderness,False,0.0413532559150779,1.0,0.8499999999999552
+Search and rescue,Offshore/wilderness,True,0.0,1.0,0.8499999999999552
+Fleet/swarm,Open sky,False,0.03975474308674968,1.0,0.3166666666666605
+Fleet/swarm,Open sky,True,0.0,1.0,0.3166666666666605
+Fleet/swarm,Urban canyon,False,0.06239170484819845,1.0,0.6833333333333211
+Fleet/swarm,Urban canyon,True,0.0,1.0,0.6833333333333211
+Fleet/swarm,Rural/remote,False,0.0626075789514388,1.0,0.6833333333333208
+Fleet/swarm,Rural/remote,True,0.0,1.0,0.6833333333333208
+Fleet/swarm,Disaster zone,False,0.11326976829294721,1.0,2.1166666666666427
+Fleet/swarm,Disaster zone,True,0.0,1.0,2.1166666666666427
+Fleet/swarm,Offshore/wilderness,False,0.02032520325203252,1.0,0.6833333333333327
+Fleet/swarm,Offshore/wilderness,True,0.0,1.0,0.6833333333333327
+Agriculture survey,Open sky,False,0.035138594336247546,1.0,0.2499999999999929
+Agriculture survey,Open sky,True,0.0,1.0,0.2499999999999929
+Agriculture survey,Urban canyon,False,0.0847470398592411,1.0,0.7333333333332916
+Agriculture survey,Urban canyon,True,0.0,1.0,0.7333333333332916
+Agriculture survey,Rural/remote,False,0.03636370088575971,1.0,0.5499999999999862
+Agriculture survey,Rural/remote,True,0.0,1.0,0.5499999999999862
+Agriculture survey,Disaster zone,False,0.16939454493047965,1.0,2.1499999999999146
+Agriculture survey,Disaster zone,True,0.0,1.0,2.1499999999999146
+Agriculture survey,Offshore/wilderness,False,0.03647268157610296,1.0,1.0166666666666269
+Agriculture survey,Offshore/wilderness,True,0.0,1.0,1.0166666666666269

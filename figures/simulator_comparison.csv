@@ -1,0 +1,14 @@
+capability,ns3_raw,FlyNetSim,DroNS3,DroneNetSim,RF_SITL,AirSim_Gazebo,AeroDrift
+engine,DES C++,ns3+ArduPilot,ns3+ArduPilot,trace+ns3,channel emulator,physics engine,SimPy Python
+models_PHY_MAC_throughput,yes,yes,yes,partial,yes,no,no
+flight_dynamics,no,SITL,SITL,partial,swarm,high-fidelity,kinematic
+first_class_output,throughput,throughput,throughput,video QoE,channel,trajectory,control safety
+unsafe_command_rate,no,no,no,no,no,no,yes
+staleness_distribution,no,no,no,no,no,no,yes
+safety_latency,no,no,no,no,no,no,yes
+bursty_outage_handover_model,manual,manual,manual,trace,yes,no,built-in
+technology_profiles,no,no,no,no,no,no,yes
+pluggable_agentic_controller,no,partial,partial,no,no,partial,yes
+builtin_safety_mitigation,no,no,no,no,no,no,yes
+hardware_free_pure_python,no,no,no,partial,no,no,yes
+setup_weight,heavy,heavy,medium,medium,medium,heavy,light

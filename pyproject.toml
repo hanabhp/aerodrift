@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aerodrift"
+version = "0.1.0"
+description = "A SimPy measurement tool for the safety of UAV command-and-control under link degradation"
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+dependencies = ["simpy>=4.0", "numpy>=1.21", "matplotlib>=3.5"]
+
+[project.scripts]
+aerodrift-sweep = "aerodrift.sweep:__main__"
+
+[tool.setuptools.packages.find]
+include = ["aerodrift*"]
